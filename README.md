@@ -1,3 +1,5 @@
+<img src="assets/banner.svg" width="100%" alt="Lucas Martins, desenvolvedor full-stack. Uma pipa em pixel art voa sobre a cidade ao entardecer.">
+
 # Oi, eu sou o Lucas 👋
 
 Desenvolvedor full-stack em Belo Horizonte. Trabalho com web desde 2023 e faço produtos completos, da interface ao banco de dados.
@@ -25,11 +27,11 @@ Um jogo diário de perguntas em que a resposta mais rara faz a pipa subir mais a
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://portfolio-pessoal-alpha-ashy.vercel.app/#projetos"><img src="assets/atlas2b.jpg" alt="Logo do Atlas2B"></a>
+<a href="https://portfolio-pessoal-alpha-ashy.vercel.app/projetos/atlas2b"><img src="assets/atlas2b.jpg" alt="Logo do Atlas2B"></a>
 <h3>Atlas2B</h3>
-Inteligência territorial para prospecção: usa dados públicos para encontrar empresas em uma região.
+Inteligência territorial para prospecção: usa dados públicos para encontrar empresas em uma região. Projeto encerrado.
 <br><br>
-<em>Finds business leads by region using public data.</em>
+<em>Finds business leads by region using public data. No longer running.</em>
 <br><br>
 <sub>React · TypeScript · Kotlin · Ktor · PostgreSQL · Docker</sub>
 </td>
@@ -49,12 +51,33 @@ O código desses projetos é privado. *The source code for these projects is pri
 
 ## Tecnologias · Tech
 
-| | |
-|:--|:--|
-| **Front-end** | TypeScript, JavaScript, React, Next.js, Tailwind CSS |
-| **Back-end** | PHP, Laravel, Node.js, Python, Kotlin |
-| **Dados · Data** | PostgreSQL, MySQL, SQLite |
+<table>
+<tr><td><b>Front-end</b></td><td>TypeScript, JavaScript, React, Next.js, Tailwind CSS</td></tr>
+<tr><td><b>Back-end</b></td><td>PHP, Laravel, Node.js, Python, Kotlin</td></tr>
+<tr><td><b>Dados · Data</b></td><td>PostgreSQL, MySQL, SQLite</td></tr>
+</table>
 
 ## Por onde comecei · Where I started
 
-[Meu primeiro site](https://github.com/LukeVini/First-Web-Design) · [Primeiro portfólio](https://github.com/LukeVini/My-portifolio) · [Primeiro programa em Go](https://github.com/LukeVini/Go-introduction) · [O botão que foge](https://github.com/LukeVini/Date-With-Me)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/LukeVini/First-Web-Design"><img src="assets/primeiro-site.svg" width="100%" alt="Meu primeiro site"></a>
+<br><b><a href="https://github.com/LukeVini/First-Web-Design">Meu primeiro site</a></b><br><sub>HTML e CSS, 2023</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/LukeVini/My-portifolio"><img src="assets/primeiro-portfolio.svg" width="100%" alt="Primeiro portfólio"></a>
+<br><b><a href="https://github.com/LukeVini/My-portifolio">Primeiro portfólio</a></b><br><sub>Next.js, 2023</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/LukeVini/Go-introduction"><img src="assets/introducao-go.svg" width="100%" alt="Primeiro programa em Go"></a>
+<br><b><a href="https://github.com/LukeVini/Go-introduction">Primeiro programa em Go</a></b><br><sub>Go, 2023</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/LukeVini/Date-With-Me"><img src="assets/botao-que-foge.svg" width="100%" alt="O botão que foge"></a>
+<br><b><a href="https://github.com/LukeVini/Date-With-Me">O botão que foge</a></b><br><sub>JavaScript, 2023</sub>
+</td>
+</tr>
+</table>
