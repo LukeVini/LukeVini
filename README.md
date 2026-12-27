@@ -16,7 +16,7 @@ Um jogo diário de perguntas em que a resposta mais rara faz a pipa subir mais a
 
 *A daily trivia game where the rarest answer makes your kite fly highest.*
 
-**[Ver o projeto · See the project →](https://github.com/LukeVini/kitedle)**
+**[▶ Jogar · Play](https://kitedle.pages.dev)** &nbsp;·&nbsp; **[Ver o projeto · See the project →](https://github.com/LukeVini/kitedle)**
 
 ---
 
