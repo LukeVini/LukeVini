@@ -51,11 +51,7 @@ O código desses projetos é privado. *The source code for these projects is pri
 
 ## Tecnologias · Tech
 
-<table>
-<tr><td><b>Front-end</b></td><td>TypeScript, JavaScript, React, Next.js, Tailwind CSS</td></tr>
-<tr><td><b>Back-end</b></td><td>PHP, Laravel, Node.js, Python, Kotlin</td></tr>
-<tr><td><b>Dados · Data</b></td><td>PostgreSQL, MySQL, SQLite</td></tr>
-</table>
+<img src="assets/tecnologias.svg" width="100%" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, PHP, Laravel, Node.js, Python, Kotlin, PostgreSQL, MySQL, SQLite, Docker e Git">
 
 ## Por onde comecei · Where I started
 
@@ -81,3 +77,5 @@ O código desses projetos é privado. *The source code for these projects is pri
 </td>
 </tr>
 </table>
+
+<a href="https://kitedle.pages.dev"><img src="assets/final.svg" width="100%" alt="Da laje até a Lua: a pipa do Kitedle chega à Lua. Clique para jogar."></a>
